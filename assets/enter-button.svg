@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 200" width="720" height="200" font-family="'JetBrains Mono','Fira Code',Consolas,'DejaVu Sans Mono','Courier New',monospace">
+<style>
+.shine{animation:shine 4s ease-in-out infinite}
+@keyframes shine{0%{transform:translateX(-200px)}60%,100%{transform:translateX(820px)}}
+.tick{animation:tick 35s linear infinite}
+@keyframes tick{from{transform:translateX(-1479.6px)}to{transform:translateX(0)}}
+</style>
+<defs>
+<linearGradient id="sh" x1="0" x2="1"><stop offset="0" stop-color="#4a9eff" stop-opacity="0"/><stop offset=".5" stop-color="#8cc8ff" stop-opacity=".14"/><stop offset="1" stop-color="#4a9eff" stop-opacity="0"/></linearGradient>
+<linearGradient id="fade" x1="0" x2="1"><stop offset="0" stop-color="#060b14"/><stop offset=".1" stop-color="#060b14" stop-opacity="0"/><stop offset=".9" stop-color="#060b14" stop-opacity="0"/><stop offset="1" stop-color="#060b14"/></linearGradient>
+<clipPath id="in"><rect x="10" y="10" width="700" height="180" rx="10"/></clipPath>
+<clipPath id="band"><rect x="11" y="122" width="698" height="66"/></clipPath>
+</defs>
+<rect x="10" y="10" width="700" height="180" rx="10" fill="#060b14" stroke="#4a9eff" stroke-width="2"/>
+<g clip-path="url(#in)"><rect class="shine" x="0" y="0" width="160" height="200" fill="url(#sh)" transform="skewX(-20)"/></g>
+<text x="360.0" y="68" font-family="Inter,'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="30" font-weight="700" fill="#ffffff" text-anchor="middle">View full profile  →</text>
+<text x="360.0" y="98" font-size="14" fill="#6f86a8" text-anchor="middle">the-chalante.github.io/the-chalante</text>
+<rect x="11" y="122" width="698" height="1" fill="#4a9eff" opacity=".35"/>
+<g clip-path="url(#in)"><rect x="11" y="123" width="698" height="66" fill="#0a1322"/></g>
+<g clip-path="url(#band)"><g class="tick">
+<text x="0.0" y="162" font-size="18" font-weight="bold" fill="#4a9eff" textLength="1479.6" lengthAdjust="spacingAndGlyphs">NEURAL MACHINE TRANSLATION  ·  KNOWLEDGE DISTILLATION  ·  LOW-RESOURCE LANGUAGES  ·  EFFICIENT INFERENCE  ·  PYTHON  ·  RUST  ·  C++  ·  </text>
+<text x="1479.6" y="162" font-size="18" font-weight="bold" fill="#4a9eff" textLength="1479.6" lengthAdjust="spacingAndGlyphs">NEURAL MACHINE TRANSLATION  ·  KNOWLEDGE DISTILLATION  ·  LOW-RESOURCE LANGUAGES  ·  EFFICIENT INFERENCE  ·  PYTHON  ·  RUST  ·  C++  ·  </text>
+<text x="2959.2" y="162" font-size="18" font-weight="bold" fill="#4a9eff" textLength="1479.6" lengthAdjust="spacingAndGlyphs">NEURAL MACHINE TRANSLATION  ·  KNOWLEDGE DISTILLATION  ·  LOW-RESOURCE LANGUAGES  ·  EFFICIENT INFERENCE  ·  PYTHON  ·  RUST  ·  C++  ·  </text>
+</g><rect x="11" y="122" width="698" height="66" fill="url(#fade)"/></g>
+</svg>
