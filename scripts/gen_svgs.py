@@ -73,10 +73,10 @@ s.append(f'<g class="in" style="animation-delay:1s"><text x="{X}" y="186" font-f
 s.append(f'<rect x="{X}" y="208" width="0" height="3" rx="1.5" fill="url(#rule)"><animate attributeName="width" from="0" to="110" begin="1.3s" dur=".5s" fill="freeze"/></rect>')
 
 # subtitle
-t, sw = typed(X, 256, [("Undergraduate researcher", CY), (" · ", DIM), ("Machine translation for low-resource languages", CY)], 20, 1.7, 1.4, "s1")
+t, sw = typed(X, 256, [("AI Engineering student", CY), (" · ", DIM), ("Machine translation for low-resource languages", CY)], 20, 1.7, 1.4, "s1")
 s.append(t)
 s.append(f'<g opacity="0"><set attributeName="opacity" to="1" begin="3.1s" fill="freeze"/><rect class="blink" x="{X + sw + 8:.0f}" y="239" width="10" height="21" fill="{BL}"/></g>')
-s.append(f'<text class="in" style="animation-delay:2.4s" x="{X}" y="290" font-family="{SANS}" font-size="17" fill="{DIM}">AI Engineering, University of Alicante · Transducens research group</text>')
+s.append(f'<text class="in" style="animation-delay:2.4s" x="{X}" y="290" font-family="{SANS}" font-size="17" fill="{DIM}">University of Alicante, Spain</text>')
 
 # status bar
 s.append(f'<rect y="{H - 46}" width="{W}" height="46" fill="#0a1322"/><rect y="{H - 46}" width="{W}" height="1" fill="{BL}" opacity=".3"/>')

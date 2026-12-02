@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/banner.svg" width="100%" alt="Carlos Salas Alarcón — Undergraduate researcher, machine translation for low-resource languages">
+<img src="assets/banner.svg" width="100%" alt="Carlos Salas Alarcón — AI Engineering student, machine translation for low-resource languages">
 
 <br><br>
 
