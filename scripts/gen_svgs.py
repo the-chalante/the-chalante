@@ -89,7 +89,7 @@ open(os.path.join(OUT, "banner.svg"), "w").write("\n".join(s))
 
 # ---------------------------------------------------------------- button
 TOPICS = ["NEURAL MACHINE TRANSLATION", "KNOWLEDGE DISTILLATION", "LOW-RESOURCE LANGUAGES",
-          "EFFICIENT INFERENCE", "PYTHON", "RUST", "C++"]
+          "EFFICIENT INFERENCE", "PYTHON", "C++"]
 BW, BH = 720, 200
 tick = "".join(f"{k}  ·  " for k in TOPICS)
 tsz = 18

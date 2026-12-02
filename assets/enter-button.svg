@@ -2,8 +2,8 @@
 <style>
 .shine{animation:shine 4s ease-in-out infinite}
 @keyframes shine{0%{transform:translateX(-200px)}60%,100%{transform:translateX(820px)}}
-.tick{animation:tick 35s linear infinite}
-@keyframes tick{from{transform:translateX(-1479.6px)}to{transform:translateX(0)}}
+.tick{animation:tick 30s linear infinite}
+@keyframes tick{from{transform:translateX(-1382.4px)}to{transform:translateX(0)}}
 </style>
 <defs>
 <linearGradient id="sh" x1="0" x2="1"><stop offset="0" stop-color="#4a9eff" stop-opacity="0"/><stop offset=".5" stop-color="#8cc8ff" stop-opacity=".14"/><stop offset="1" stop-color="#4a9eff" stop-opacity="0"/></linearGradient>
@@ -18,8 +18,8 @@
 <rect x="11" y="122" width="698" height="1" fill="#4a9eff" opacity=".35"/>
 <g clip-path="url(#in)"><rect x="11" y="123" width="698" height="66" fill="#0a1322"/></g>
 <g clip-path="url(#band)"><g class="tick">
-<text x="0.0" y="162" font-size="18" font-weight="bold" fill="#4a9eff" textLength="1479.6" lengthAdjust="spacingAndGlyphs">NEURAL MACHINE TRANSLATION  ·  KNOWLEDGE DISTILLATION  ·  LOW-RESOURCE LANGUAGES  ·  EFFICIENT INFERENCE  ·  PYTHON  ·  RUST  ·  C++  ·  </text>
-<text x="1479.6" y="162" font-size="18" font-weight="bold" fill="#4a9eff" textLength="1479.6" lengthAdjust="spacingAndGlyphs">NEURAL MACHINE TRANSLATION  ·  KNOWLEDGE DISTILLATION  ·  LOW-RESOURCE LANGUAGES  ·  EFFICIENT INFERENCE  ·  PYTHON  ·  RUST  ·  C++  ·  </text>
-<text x="2959.2" y="162" font-size="18" font-weight="bold" fill="#4a9eff" textLength="1479.6" lengthAdjust="spacingAndGlyphs">NEURAL MACHINE TRANSLATION  ·  KNOWLEDGE DISTILLATION  ·  LOW-RESOURCE LANGUAGES  ·  EFFICIENT INFERENCE  ·  PYTHON  ·  RUST  ·  C++  ·  </text>
+<text x="0.0" y="162" font-size="18" font-weight="bold" fill="#4a9eff" textLength="1382.4" lengthAdjust="spacingAndGlyphs">NEURAL MACHINE TRANSLATION  ·  KNOWLEDGE DISTILLATION  ·  LOW-RESOURCE LANGUAGES  ·  EFFICIENT INFERENCE  ·  PYTHON  ·  C++  ·  </text>
+<text x="1382.4" y="162" font-size="18" font-weight="bold" fill="#4a9eff" textLength="1382.4" lengthAdjust="spacingAndGlyphs">NEURAL MACHINE TRANSLATION  ·  KNOWLEDGE DISTILLATION  ·  LOW-RESOURCE LANGUAGES  ·  EFFICIENT INFERENCE  ·  PYTHON  ·  C++  ·  </text>
+<text x="2764.8" y="162" font-size="18" font-weight="bold" fill="#4a9eff" textLength="1382.4" lengthAdjust="spacingAndGlyphs">NEURAL MACHINE TRANSLATION  ·  KNOWLEDGE DISTILLATION  ·  LOW-RESOURCE LANGUAGES  ·  EFFICIENT INFERENCE  ·  PYTHON  ·  C++  ·  </text>
 </g><rect x="11" y="122" width="698" height="66" fill="url(#fade)"/></g>
 </svg>
